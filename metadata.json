@@ -1,0 +1,5 @@
+{
+  "name": "Puter TUI - LLM Terminal",
+  "description": "An LLM-powered terminal user interface for the future. Type a command and get a creative, AI-generated response, streamed back to you in a retro-futuristic TUI.",
+  "requestFramePermissions": []
+}
